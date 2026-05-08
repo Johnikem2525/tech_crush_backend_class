@@ -37,7 +37,7 @@ const user = {
     city : "Awka",
     age : 25
 }
-
+// added change to test git push
 console.log (Object.keys(user))
 console.log (Object.values(user))
 console.log (Object.entries(user))
